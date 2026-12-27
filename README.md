@@ -1,4 +1,4 @@
-# Neural Network Playground
+# Live_Training_Simulator-Neutral_Network
 
 Interactive deep learning classification simulator
 built with Python and Tkinter.
